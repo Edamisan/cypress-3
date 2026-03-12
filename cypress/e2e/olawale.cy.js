@@ -1,0 +1,15 @@
+describe('LOGIN', () => {
+    cy.get('[data-test="username"]').click().type('standard_user')
+    cy.get('[data-test="password"]').click().type('secret_sauce')
+    cy.get('[data-test="login-button"]').click()
+    cy.get('[data-test="add-to-cart-sauce-labs-backpack"]').click()
+    cy.get('[data-test="add-to-cart-sauce-labs-bike-light"]').click()
+    cy.get('[data-test="shopping-cart-link"]').click()
+    cy.get('[data-test="checkout"]').click()
+    cy.get('[data-test="firstName"]').click().type('olawale')
+    cy.get('[data-test="lastName"]').click().type('oloye')
+    cy.get('[data-test="postalCode"]').click().type('123')
+    cy.get('[data-test="continue"]').click()
+    cy.get('[data-test="finish"]').click()
+  })
+
